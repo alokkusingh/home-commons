@@ -30,6 +30,8 @@
 		<module>home-commons-utils</module>
 		<module>home-commons-constants</module>
 		<module>home-commons-security</module>
+		<module>home-commons-audit</module>
+		<module>home-commons-audit-client</module>
 	</modules>
 
 	<dependencies>
